@@ -29,6 +29,3 @@ To run the project, follow these steps:
 4. Run the Flask application: `python mlapp.py`
 5. Open a web browser and go to `http://localhost:5000` to access the web application.
 
-## Contact
-
-For any questions or issues regarding this project, feel free to contact [me](mailto:dasharka05@gmail.com).
